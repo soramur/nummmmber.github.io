@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NumEar — заработок без вложений</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #050505;
+  --accent: #d2b75f;
+  --text: #e6d98c;
+  --card: #0e0e0e;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Space Grotesk', sans-serif; }
+
+body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(60px);} to {opacity: 1; transform: translateY(0);} }
+@keyframes float {0% {transform: translateX(0);} 50% {transform: translateX(20px);} 100% {transform: translateX(0);} }
+
+section { max-width: 1200px; margin: auto; padding: 60px 18px; animation: fadeUp 1s ease forwards; }
+.hero { text-align: center; }
+.hero img { width: 100%; max-width: 420px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 28px; margin-bottom: 34px; animation: float 6s ease-in-out infinite; }
+.hero h1 { font-size: clamp(30px, 7vw, 58px); font-weight: 700; }
+
+p { font-size: clamp(16px, 4.5vw, 21px); margin-top: 20px; line-height: 1.6; }
+h2 { font-size: clamp(28px, 6.5vw, 46px); font-weight: 700; margin-bottom: 32px; }
+
+.steps { display: grid; gap: 26px; }
+.step { background: var(--card); border-radius: 26px; padding: 30px; display: flex; gap: 26px; align-items: center; }
+.step-number { font-size: clamp(58px, 11vw, 92px); font-weight: 700; line-height: 1; color: var(--accent); }
+
+.safe-item { display: flex; gap: 18px; margin-bottom: 24px; }
+.safe-line { width: 4px; background: var(--accent); border-radius: 8px; }
+
+.gallery { display: grid; gap: 18px; margin-top: 42px; }
+.gallery.vertical { grid-template-columns: repeat(3, 1fr); }
+.gallery.horizontal { grid-template-columns: repeat(2, 1fr); }
+.gallery img { width: 100%; border-radius: 20px; }
+
+.cta { text-align: center; }
+.cta a { display: inline-block; margin-top: 34px; padding: 18px 44px; background: var(--accent); color: #050505; font-size: 18px; font-weight: 700; border-radius: 40px; text-decoration: none; }
+
+@media (max-width: 768px) {
+  .gallery.vertical, .gallery.horizontal { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <img src="image/hero_square.jpg" alt="NumEar">
+  <h1>NumEar — ЗАРАБОТОК БЕЗ ВЛОЖЕНИЙ</h1>
+
+  <p><strong>Привет!</strong> Это сайт проекта NumEar. Мы рады видеть тебя здесь.</p>
+  <p><strong>Объясним суть работы:</strong> мы продвигаем сайты, за это получаем бонус и делимся с тобой.</p>
+</section>
+
+<section>
+  <h2>Что делать</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <div>Ты даёшь свой номер телефона</div>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <div>Приходят 2–3 SMS с кодами — ты сообщаешь их нам</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Почему это безопасно?</h2>
+  <div class="safe-item"><div class="safe-line"></div><div>Официальные сайты РФ с лицензией с 2009 года (Фонбет, ЦУПИС)</div></div>
+  <div class="safe-item"><div class="safe-line"></div><div>С баланса ничего не списывается. Коды нужны для подтверждения, что вы не ИИ</div></div>
+  <div class="safe-item"><div class="safe-line"></div><div>Все сайты имеют лицензии</div></div>
+
+  <div class="gallery vertical">
+    <img src="image/proof_1.jpg">
+    <img src="image/proof_2.jpg">
+    <img src="image/proof_3.jpg">
+  </div>
+</section>
+
+<section>
+  <h2>Мы работаем более 3 лет</h2>
+  <p>Наш проект развивается более трёх лет. В чате более 5000 живых участников.</p>
+
+  <div class="gallery horizontal">
+    <img src="image/team_1.jpg">
+  </div>
+
+  <h2>НАШИ АДМИНИСТРАТОРЫ ВСЕГДА ПОМОГУТ С ЛЮБЫМ ВОПРОСОМ</h2>
+  <div class="gallery horizontal">
+    <img src="image/team_2.jpg">
+  </div>
+</section>
+
+<section>
+  <h2>Более 1000 отзывов!</h2>
+  <div class="gallery vertical">
+    <img src="image/otz_1.jpg" alt="Отзыв">
+  </div>
+</section>
+<section class="cta">
+  <h2>Скорее присоединяйся к нам и зарабатывай легко ❤️</h2>
+  <a href="https://t.me/+rihRooLLyYk3NWMy">Отзывы</a>
+</section>
+
+</body>
+</html>
